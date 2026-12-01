@@ -1,11 +1,11 @@
-const CACHE_NAME = 'maqayees-v1';
+const CACHE_NAME = 'maqayis-lughah-v1';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
-  './maqayees_parsed.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './maqayees_parsed.json'
 ];
 
 self.addEventListener('install', (event) => {
